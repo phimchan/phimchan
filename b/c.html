@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Pimmy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Kanit', sans-serif;
+      background: linear-gradient(135deg, #fff1f5, #f0f9ff);
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(to right, #e75480, #cc0000);
+      color: white;
+      padding: 40px 20px 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+      font-weight: 600;
+    }
+
+    header h2 {
+      margin: 5px 0 0;
+      font-size: 50px;
+      font-weight: bold;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .item {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    }
+
+    .item img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .item h5 {
+      margin: 12px;
+      font-size: 18px;
+      font-weight: 600;
+      text-align: center;
+      color: #e75480;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: #888;
+      margin: 40px 0 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>นางสาวพิมพ์จันทร์ แสนโสม (พิมมี่)</h1>
+    <h2>YouTube</h2>
+  </header>
+
+  <div class="gallery">
+    <div class="item">
+      <img src="pics/1.png" alt="หน้าแรกของ YouTube">
+      <h5>หน้าแรกของ YouTube</h5>
+    </div>
+    <div class="item">
+      <img src="pics/2.png" alt="YouTube Premium">
+      <h5>หน้าแรกของ YouTube Premium</h5>
+    </div>
+    <div class="item">
+      <img src="pics/3.png" alt="สิทธิประโยชน์ YouTube Premium">
+      <h5>สิทธิประโยชน์ของ YouTube Premium</h5>
+    </div>
+    <div class="item">
+      <img src="pics/4.png" alt="ค้นหาคลิป">
+      <h5>หน้าของการค้นหาคลิปที่อยากดู</h5>
+    </div>
+    <div class="item">
+      <img src="pics/5.png" alt="ช่องติวสอบก.พ.">
+      <h5>ช่องติวสอบก.พ.</h5>
+    </div>
+    <div class="item">
+      <img src="pics/6.png" alt="ช่องติวสอบราชการ">
+      <h5>ช่องติวสอบราชการที่ชอบดู</h5>
+    </div>
+    <div class="item">
+      <img src="pics/7.png" alt="TheghostradioOfficial">
+      <h5>ช่อง TheghostradioOfficial</h5>
+    </div>
+    <div class="item">
+      <img src="pics/8.png" alt="WorkpointOfficial">
+      <h5>ช่อง WorkpointOfficial</h5>
+    </div>
+    <div class="item">
+      <img src="pics/9.png" alt="แจ็กแปปโฮ">
+      <h5>ช่อง แจ็กแปปโฮ</h5>
+    </div>
+    <div class="item">
+      <img src="pics/10.png" alt="Muse Thailand">
+      <h5>ช่อง Muse Thailand</h5>
+    </div>
+    <div class="item">
+      <img src="pics/11.png" alt="POPS Anime Thailand">
+      <h5>ช่อง POPS Anime Thailand</h5>
+    </div>
+    <div class="item">
+      <img src="pics/12.png" alt="Ani-One Thailand">
+      <h5>ช่อง Ani-One Thailand</h5>
+    </div>
+  </div>
+
+</body>
+</html>

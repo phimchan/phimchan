@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก "ร้านเค้กพิมมี่"</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 700px;
+            margin-top: 50px;
+            margin-bottom: 50px;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+            background-color: #ffffff;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #6f42c1; /* Purple for a cake shop feel */
+        }
+        .form-label {
+            font-weight: bold;
+        }
+        .btn-primary {
+            background-color: #6f42c1;
+            border-color: #6f42c1;
+        }
+        .btn-primary:hover {
+            background-color: #59359e;
+            border-color: #59359e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>สมัครสมาชิก "ร้านเค้กพิมมี่"</h2>
+        <form>
+            <div class="mb-3">
+                <label for="fullName" class="form-label">ชื่อ-นามสกุล</label>
+                <input type="text" class="form-control" id="fullName" placeholder="ป้อนชื่อ-นามสกุลของคุณ" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">อีเมล</label>
+                <input type="email" class="form-control" id="email" placeholder="ตัวอย่าง: yourname@example.com" required>
+                <div class="form-text">เราจะไม่เปิดเผยอีเมลของคุณกับบุคคลที่สาม</div>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">รหัสผ่าน</label>
+                <input type="password" class="form-control" id="password" placeholder="ตั้งรหัสผ่าน" required minlength="8">
+                <div class="form-text">รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร</div>
+            </div>
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">ยืนยันรหัสผ่าน</label>
+                <input type="password" class="form-control" id="confirmPassword" placeholder="ยืนยันรหัสผ่านอีกครั้ง" required>
+            </div>
+            <div class="mb-3">
+                <label for="phone" class="form-label">เบอร์โทรศัพท์</label>
+                <input type="tel" class="form-control" id="phone" placeholder="ตัวอย่าง: 0812345678" pattern="[0-9]{10}" required>
+                <div class="form-text">กรุณากรอกเบอร์โทรศัพท์ 10 หลัก</div>
+            </div>
+            <div class="mb-3">
+                <label for="dob" class="form-label">วันเกิด</label>
+                <input type="date" class="form-control" id="dob" required>
+            </div>
+            <div class="mb-3">
+                <label for="age" class="form-label">อายุ</label>
+                <input type="number" class="form-control" id="age" min="10" max="99" placeholder="ป้อนอายุของคุณ">
+            </div>
+            <div class="mb-3">
+                <label for="profileColor" class="form-label">สีโปรดสำหรับโปรไฟล์ของคุณ</label>
+                <input type="color" class="form-control form-control-color" id="profileColor" value="#ff69b4" title="เลือกสี">
+            </div>
+            <div class="mb-3">
+                <label for="website" class="form-label">เว็บไซต์ (ถ้ามี)</label>
+                <input type="url" class="form-control" id="website" placeholder="ตัวอย่าง: https://www.yourwebsite.com">
+            </div>
+            <div class="mb-3">
+                <label for="memberType" class="form-label">ประเภทสมาชิกที่ต้องการ</label>
+                <select class="form-select" id="memberType" required>
+                    <option selected disabled value="">เลือกประเภท...</option>
+                    <option value="standard">สมาชิกทั่วไป</option>
+                    <option value="premium">สมาชิกพรีเมียม</option>
+                    <option value="vip">สมาชิก VIP</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">เพศ</label><br>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="male" value="male" checked>
+                    <label class="form-check-label" for="male">ชาย</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="female" value="female">
+                    <label class="form-check-label" for="female">หญิง</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="gender" id="other" value="other">
+                    <label class="form-check-label" for="other">อื่นๆ</label>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">ความสนใจ (เลือกได้มากกว่า 1)</label><br>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interest1" value="baking">
+                    <label class="form-check-label" for="interest1">การอบขนม</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interest2" value="cake_decorating">
+                    <label class="form-check-label" for="interest2">การแต่งหน้าเค้ก</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="checkbox" id="interest3" value="desserts">
+                    <label class="form-check-label" for="interest3">ของหวาน</label>
+                </div>
+            </div>
+            <div class="mb-3">
+                <label for="address" class="form-label">ที่อยู่</label>
+                <textarea class="form-control" id="address" rows="3" placeholder="ป้อนที่อยู่ของคุณ"></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="fileUpload" class="form-label">อัปโหลดรูปโปรไฟล์</label>
+                <input class="form-control" type="file" id="fileUpload" accept="image/*">
+            </div>
+            <div class="mb-3">
+                <label for="pointsRange" class="form-label">คะแนนความพึงพอใจ (1-100)</label>
+                <input type="range" class="form-range" id="pointsRange" min="1" max="100" value="50">
+            </div>
+            <div class="mb-3">
+                <label for="registrationTime" class="form-label">เวลาสมัคร</label>
+                <input type="time" class="form-control" id="registrationTime" value="12:00">
+            </div>
+            <div class="mb-3">
+                <label for="registrationDateTime" class="form-label">วันและเวลาสมัคร</label>
+                <input type="datetime-local" class="form-control" id="registrationDateTime">
+            </div>
+            <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="termsAgree" required>
+                <label class="form-check-label" for="termsAgree">ฉันยอมรับ <a href="#">ข้อกำหนดและเงื่อนไข</a></label>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">สมัครสมาชิก</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

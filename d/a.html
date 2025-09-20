@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>นางสาวพิมพ์จันทร์ แสนโสม(พิมมี่)</title>
+</head>
+
+<body>
+<center>
+<h1>นางสาวพิมพ์จันทร์ แสนโสม(พิมมี่)</h1>
+<hr>
+<h1>การสร้างฟอร์มรับข้อมูล</h1>
+
+<form method="post" action="" enctype="multipart/form-data">
+
+คำนำหน้าชื่อ 
+<input type="radio" name="title" value="นาย">นาย
+<input type="radio" name="title" value="นาง">นาง
+<input type="radio" name="title" value="นางสาว" checked>นางสาว<br>
+
+ชื่อ - สกุล <input type="text" name="fullname" autofocus required><br>
+<br>
+อายุ * <input type="number" name="age" min="1" max="10" required><br>
+<br>
+วันเดือนปีเกิด <input type="date" name="brithday"><br>
+<br>
+สีที่ชอบ <input type="color" name="color"><br>
+<br>
+ที่อยู่ <br>
+<textarea name="address"cols="50" rows="4"></textarea><br>
+
+อาชีพ
+<select name="career">
+	<option value="นิสิต/นักศึกษา">นิสิต/นักศึกษา</option>
+    <option value="พยาบาล">พยาบาล</option>
+    <option value="ครู">ครู</option>
+    <option value="ทหาร">ทหาร</option>
+    <option value="ตำรวจ">ตำรวจ</option>
+    <option value="โปรแกรมเมอร์">โปรแกรมเมอร์</option>
+    <option value="ร้านเค้ก">ร้านเค้ก</option>
+</select><br>
+
+อาหารที่ชอบ
+<input type="checkbox" name="food[]" value="ส้มตำ"> ส้มตำ
+<input type="checkbox" name="food[]" value="ปลาเผา"> ปลาเผา
+<input type="checkbox" name="food[]" value="ไข่เจียว"> ไข่เจียว
+<input type="checkbox" name="food[]" value="หมูกระทะ"> หมูกระทะ
+<input type="checkbox" name="food[]" value="หมาล่า"> หมาล่า
+<input type="checkbox" name="food[]" value="ปิ้งกบ"> ปิ้งกบ
+<br><br>
+<!--<input type="submit" name="Submit" value="ลงทะเบียน">-->
+<button type="submit" name="Submit">ลงทะเบียน</button>
+<button type="reset" >Reset</button>
+<button type="button" onClick="window.print() ;">พิมพ์หน้านี้</button>
+<button type="button" onClick="window.print() ;">พิมพ์หน้านี้</button>
+<button type="button" onClick="alert('สวัสดี') ;">สวัสดี</button>
+<button type="button" onClick="window.location='https://www.msu.ac.th';">Go to msu</button>
+
+</form>
+
+</body>
+</html>
